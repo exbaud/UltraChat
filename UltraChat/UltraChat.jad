@@ -1,0 +1,8 @@
+MIDlet-1: UltraChat, /icon.png, com.exbaud.ultrachat.UltraChatMIDlet
+MIDlet-Jar-Size: 0
+MIDlet-Jar-URL: UltraChat.jar
+MIDlet-Name: UltraChat
+MIDlet-Vendor: ExBaud
+MIDlet-Version: 1.0.0
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0

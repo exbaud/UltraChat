@@ -1,0 +1,17 @@
+{
+  "name": "ultrachat-proxy",
+  "version": "1.0.0",
+  "description": "Proxy HTTP leger pour le client J2ME UltraChat vers Gemini API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.31.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
